@@ -1,0 +1,6 @@
+[package]
+name = "shared_async_state"
+edition = "2021"
+
+[dependencies]
+tokio = { version = "1", features = ["full"] }

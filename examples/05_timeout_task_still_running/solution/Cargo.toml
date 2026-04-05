@@ -1,0 +1,6 @@
+[package]
+name = "timeout_task_still_running"
+edition = "2021"
+
+[dependencies]
+tokio = { version = "1", features = ["full"] }

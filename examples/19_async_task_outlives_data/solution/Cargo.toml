@@ -1,0 +1,7 @@
+[package]
+name = "async_task_outlives_data"
+edition = "2021"
+
+[dependencies]
+tokio = { version = "1", features = ["full"] }
+futures = "0.3"

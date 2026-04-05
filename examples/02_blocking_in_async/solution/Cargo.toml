@@ -1,0 +1,6 @@
+[package]
+name = "blocking_in_async"
+edition = "2021"
+
+[dependencies]
+tokio = { version = "1", features = ["full"] }

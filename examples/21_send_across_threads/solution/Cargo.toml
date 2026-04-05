@@ -1,0 +1,3 @@
+[package]
+name = "send_across_threads"
+edition = "2021"

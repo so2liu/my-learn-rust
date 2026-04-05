@@ -1,0 +1,4 @@
+[package]
+name = "condvar_spurious_wakeup"
+version = "0.1.0"
+edition = "2021"

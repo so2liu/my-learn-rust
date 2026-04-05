@@ -1,0 +1,6 @@
+[package]
+name = "forgotten_await"
+edition = "2021"
+
+[dependencies]
+tokio = { version = "1", features = ["full"] }

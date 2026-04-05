@@ -1,0 +1,4 @@
+[package]
+name = "channel_type_safety"
+version = "0.1.0"
+edition = "2021"

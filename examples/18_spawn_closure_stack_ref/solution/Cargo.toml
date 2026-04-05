@@ -1,0 +1,3 @@
+[package]
+name = "spawn_closure_stack_ref"
+edition = "2021"

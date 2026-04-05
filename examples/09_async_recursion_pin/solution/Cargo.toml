@@ -1,0 +1,7 @@
+[package]
+name = "async_recursion_pin"
+edition = "2021"
+
+[dependencies]
+tokio = { version = "1", features = ["full"] }
+async-recursion = "1"

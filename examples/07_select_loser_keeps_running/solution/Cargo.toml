@@ -1,0 +1,6 @@
+[package]
+name = "select_loser_keeps_running"
+edition = "2021"
+
+[dependencies]
+tokio = { version = "1", features = ["full"] }
